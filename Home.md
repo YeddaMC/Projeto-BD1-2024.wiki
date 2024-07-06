@@ -32,7 +32,7 @@ do banco e consultas SQL para recuperação da informação (assunto exposto aba
 
 ## Características técnicas
 
- O projeto pode ser feito individualmente ou em equipes de até quatro integrantes;
+ O projeto pode ser feito  individualmente ou em equipes de até quatro integrantes;
 
  O projeto deve ser elaborado e arranjado sobre a forma de um documento, contendo texto, imagens e tabelas.
 
